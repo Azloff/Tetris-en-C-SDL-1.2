@@ -1,0 +1,24 @@
+# Fichiers compilés
+*.exe
+*.o
+*.a
+*.so
+
+# Dossiers de build
+build/
+bin/
+
+# Fichiers SDL2 (si utilisés)
+*.dll
+*.lib
+
+# Fichiers temporaires
+*.swp
+*~
+.DS_Store
+*.tmp
+*.log
+*.txt
+
+# Fichiers de projet VS Code
+.vscode/.vscode/ 
