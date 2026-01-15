@@ -1,0 +1,25 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build-tetris",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-g",
+                "-IC:/msys64/mingw64/include",
+                "-LC:/msys64/mingw64/lib",
+                "-lSDL",
+                "-lSDLmain",
+                "-lSDL_ttf",
+                "-o", "tetris.exe",
+                "src/main.c", "src/grid.c", "src/pieces.c", "src/render.c"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
